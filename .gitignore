@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded data: big, and src/fetch_data.py rebuilds it.
+data/raw/
+data/*.db
+
+# Keep the charts and the outputs in git: they are what the README shows.
+!charts/*.png
+
+# My own Arabic study notes: keep them local, not in the public repo.
+NOTES_AR.md

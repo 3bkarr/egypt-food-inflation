@@ -1,0 +1,4 @@
+# Everything else (urllib, sqlite3, json, zipfile) is in the Python standard library.
+pandas>=2.0,<3.0
+numpy>=1.24
+matplotlib>=3.7

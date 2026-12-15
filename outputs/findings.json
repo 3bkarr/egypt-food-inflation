@@ -1,0 +1,97 @@
+{
+  "generated_at_utc": "2026-12-15T07:00:00Z",
+  "sources": {
+    "faostat": "https://bulks-faostat.fao.org/production/ConsumerPriceIndices_E_All_Data_(Normalized).zip",
+    "world_bank_indicators": {
+      "fx_lcu_per_usd": "PA.NUS.FCRF",
+      "inflation_pct": "FP.CPI.TOTL.ZG"
+    }
+  },
+  "coverage": {
+    "countries": 8,
+    "months_per_country": 318,
+    "first_month": "2000-01-01",
+    "last_month": "2026-06-01",
+    "egypt_months_official": 122,
+    "egypt_months_estimated": 196
+  },
+  "source_validation": {
+    "years_compared": 11,
+    "max_abs_difference_pp": 0.0
+  },
+  "egypt": {
+    "first_month": "2000-01-01",
+    "first_food_index": 20.3,
+    "last_month": "2026-06-01",
+    "last_food_index": 618.4,
+    "food_index_2015_01": 92.3,
+    "food_change_since_first_pct": 2943.0,
+    "food_multiple_since_first": 30.5,
+    "peak_yoy_month": "2023-09-01",
+    "peak_yoy_pct": 73.6,
+    "lowest_yoy_month": "2019-10-01",
+    "lowest_yoy_pct": -4.8,
+    "latest_food_yoy_pct": 5.4,
+    "latest_general_yoy_pct": 14.3,
+    "avg_food_yoy_since_2022": 28.7,
+    "worst_year": {
+      "year": 2023,
+      "food_yoy_pct": 63.8,
+      "general_yoy_pct": 33.9,
+      "food_minus_general_pp": 29.9
+    },
+    "latest_year": {
+      "year": 2026,
+      "status": "partial",
+      "food_yoy_pct": 5.8,
+      "general_yoy_pct": 11.4,
+      "food_minus_general_pp": -5.7
+    }
+  },
+  "currency": {
+    "first_year": 2000,
+    "first_food_index_usd": 5.91,
+    "last_year": 2025,
+    "last_food_index_usd": 11.82,
+    "egp_per_usd_first": 3.47,
+    "egp_per_usd_last": 49.23,
+    "usd_multiple": 2.0,
+    "egp_multiple": 28.4,
+    "pearson_r_fx_vs_food": 0.743,
+    "pearson_years": 25
+  },
+  "peers": {
+    "Türkiye": {
+      "avg_food_inflation_2022_2025": 60.4,
+      "rank": 1
+    },
+    "Egypt": {
+      "avg_food_inflation_2022_2025": 31.5,
+      "rank": 2
+    },
+    "Tunisia": {
+      "avg_food_inflation_2022_2025": 10.3,
+      "rank": 3
+    },
+    "Romania": {
+      "avg_food_inflation_2022_2025": 10.2,
+      "rank": 4
+    },
+    "Croatia": {
+      "avg_food_inflation_2022_2025": 8.6,
+      "rank": 5
+    },
+    "Germany": {
+      "avg_food_inflation_2022_2025": 7.3,
+      "rank": 6
+    },
+    "Morocco": {
+      "avg_food_inflation_2022_2025": 6.4,
+      "rank": 7
+    },
+    "Jordan": {
+      "avg_food_inflation_2022_2025": 1.7,
+      "rank": 8
+    }
+  }
+}
